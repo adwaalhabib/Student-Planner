@@ -37,5 +37,5 @@ This project was developed collaboratively as part of a university programming c
 
 ## Contributors
 
-- Adwa Alhabib 
-- Raghad Almeaither 
+- Adwa Alhabib (adwaalhabib)
+- Raghad Almeaither (raghadmansour77)
